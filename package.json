@@ -1,0 +1,29 @@
+{
+  "name": "is219-cli-toolkit",
+  "version": "1.0.0",
+  "description": "AI-powered CLI toolkit with web search, image generation, and design feedback tools",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "search": "node src/web-search.js",
+    "generate-image": "node src/image-generator.js",
+    "screenshot-feedback": "node src/screenshot-feedback.js",
+    "toolkit": "node index.js"
+  },
+  "keywords": [
+    "ai",
+    "cli",
+    "openai",
+    "gemini",
+    "toolkit"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^17.3.1",
+    "openai": "^6.21.0",
+    "playwright": "^1.58.2",
+    "readline": "^1.3.0"
+  }
+}
